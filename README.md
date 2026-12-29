@@ -1,5 +1,5 @@
 # C&S Estratégia — distribuição
 
-Distribuição criptografada para GitHub Pages. O código-fonte permanece no repositório privado. Nenhum documento ou base fiscal de cliente é publicado.
+Distribuição para GitHub Pages, aberta sem senha. O código-fonte permanece no repositório privado. Nenhum documento, base fiscal de cliente ou chave de acesso é publicado.
 
-Código da versão de origem: 5b03180
+Código da versão de origem: d0adb88
